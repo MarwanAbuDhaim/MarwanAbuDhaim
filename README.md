@@ -21,7 +21,7 @@ I specialize in data cleaning, visualization, and creating interactive dashboard
 
 *(Here you will find links to my detailed project repositories)*
 
-1.  **[🛡️ Credit Card Risk & Fraud Analytics Dashboard]([https://github.com/MarwanAbuDhaim/Credit-Card-Fraud-Analysis-PowerBI](https://github.com/MarwanAbuDhaim/Credit-Card-Fraud-Analysis-PowerBI))**
+1.  1. **[🛡️ Credit Card Risk & Fraud Analytics Dashboard](https://github.com/MarwanAbuDhaim/Credit-Card-Fraud-Analysis-PowerBI)**
     *   *Tools:* Power BI, DAX, Data Modeling
     *   *Description:* Analyzed 13.3M+ transactions to identify high-risk patterns.
 
