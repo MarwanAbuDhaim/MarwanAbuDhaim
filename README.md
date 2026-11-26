@@ -1,16 +1,43 @@
-## Hi there 👋
+### 👋 Hi, I'm Marwan AbuDhaim!
 
-<!--
-**MarwanAbuDhaim/MarwanAbuDhaim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Intelligence & Data Analyst | Aspiring Data Scientist**
 
-Here are some ideas to get you started:
+I am a passionate Business Intelligence and Data Analyst with hands-on experience in transforming raw data into actionable insights. Currently pursuing my Bachelor's degree in Business Intelligence and Data Analytics at Middle East University, Jordan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in data cleaning, visualization, and creating interactive dashboards. My toolkit includes **SQL, Microsoft Power BI, Python, and Advanced Excel.**
+
+---
+
+### 🛠️ Technical Skills
+
+*   **BI Tools:** Microsoft Power BI (DAX, Data Modeling, Power Query)
+*   **Databases:** SQL (SQL Server), MySQL
+*   **Languages:** Python (Pandas, Matplotlib), Basic R
+*   **Other:** Advanced Excel, Data Warehousing Concepts
+
+---
+
+### 📂 Featured Projects
+
+*(Here you will find links to my detailed project repositories)*
+
+1.  **[🛡️ Credit Card Risk & Fraud Analytics Dashboard](LINK_TO_REPO_1)**
+    *   *Tools:* Power BI, DAX, Data Modeling
+    *   *Description:* Analyzed 13.3M+ transactions to identify high-risk patterns.
+
+2.  **[🏠 Real Estate Pricing & Neighborhood Analytics](LINK_TO_REPO_2)**
+    *   *Tools:* Power BI, Excel
+    *   *Description:* Evaluated market trends and pricing optimization.
+
+---
+
+### 📫 How to reach me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwan-abudhaim)  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwanforbusiness0@gmail.com)
+
+
+
+
+
+---
+*(Note: This profile is under construction as I upload more projects)*
