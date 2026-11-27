@@ -25,7 +25,7 @@ I specialize in data cleaning, visualization, and creating interactive dashboard
     *   *Tools:* Power BI, DAX, Data Modeling
     *   *Description:* Analyzed 13.3M+ transactions to identify high-risk patterns.
 
-2.  **[🏠 Real Estate Pricing & Neighborhood Analytics]([https://github.com/MarwanAbuDhaim/Real-Estate-Market-Analytics-PowerBI](https://github.com/MarwanAbuDhaim/Real-Estate-Market-Analytics-PowerBI))**
+2.  **[🏠 Real Estate Pricing & Neighborhood Analytics]([https://github.com/MarwanAbuDhaim/Real-Estate-Market-Analytics-PowerBI]**
     *   *Tools:* Power BI, Excel
     *   *Description:* Evaluated market trends and pricing optimization.
 
