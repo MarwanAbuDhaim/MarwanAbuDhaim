@@ -17,21 +17,6 @@ I specialize in data cleaning, visualization, and creating interactive dashboard
 
 ---
 
-### 📂 Featured Projects
-
-*(Here you will find links to my detailed project repositories)*
-
-
-1. **[🛡️ Credit Card Risk & Fraud Analytics Dashboard](https://github.com/MarwanAbuDhaim/Credit-Card-Fraud-Analysis-PowerBI)**
-   * *Tools:* Power BI, DAX, Data Modeling
-   * *Description:* Analyzed 13M+ transactions to identify high-risk patterns.
-
-2. **[🏠 Real Estate Pricing & Neighborhood Analytics](https://github.com/MarwanAbuDhaim/Real-Estate-Market-Analytics-PowerBI)**
-   * *Tools:* Power BI, Excel
-   * *Description:* Evaluated market trends and pricing optimization.
-
----
-
 ### 📫 How to reach me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwan-abudhaim)  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwanforbusiness0@gmail.com)
